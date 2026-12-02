@@ -4,6 +4,11 @@ A C program that finds the largest square without obstacles in a grid. It reads 
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Dynamic programming to find the largest obstacle-free square in a grid.
+- Map parsing, grid traversal, and marking the selected square in the output.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make and Clang installed:
